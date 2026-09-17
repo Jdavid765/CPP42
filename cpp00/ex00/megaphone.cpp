@@ -7,6 +7,7 @@ void	tupper_line(char **av)
 		for(int x = 0; av[i][x]; x++)
 			std::cout << (char)toupper(av[i][x]);
 	}
+	std::cout << std::endl;
 }
 
 int main(int ac, char **av)
