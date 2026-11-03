@@ -1,19 +1,14 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   phonebook.h                                        :+:      :+:    :+:   */
+/*   contact.cpp                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: canoduran <canoduran@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/06/22 09:22:58 by canoduran         #+#    #+#             */
-/*   Updated: 2026/06/22 09:23:30 by canoduran        ###   ########.fr       */
+/*   Created: 2026/10/29 17:51:44 by canoduran         #+#    #+#             */
+/*   Updated: 2026/10/29 17:57:45 by canoduran        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef PHONEBOOK_H
-# define PHONEBOOK_H
+#include "contact.hpp"
 
-# include <iostream>
-
-
-#endif
