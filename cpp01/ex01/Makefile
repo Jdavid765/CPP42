@@ -1,7 +1,8 @@
-NAME = Moar Brainz!
+NAME = Moar-Brainz
 CC = c++
 SRC = main.cpp \
-	Zombie.cpp
+	Zombie.cpp \
+	zombieHorde.cpp 
 OBJ = $(SRC:.cpp=.o)
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98
 RM = rm -rf
