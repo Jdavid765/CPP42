@@ -6,7 +6,7 @@
 /*   By: canoduran <canoduran@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 23:23:49 by canoduran         #+#    #+#             */
-/*   Updated: 2026/11/30 18:07:29 by canoduran        ###   ########.fr       */
+/*   Updated: 2026/11/30 23:05:42 by canoduran        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,5 +27,5 @@ int	main(void) {
 
 	delete fedore;
 	delete dia;
-	return (1);
+	return (0);
 }
